@@ -2,7 +2,7 @@
 
 # HEESANG KIM
 
-**Computer Science · Autonomous Driving · AI Systems**
+**Computer Science**
 
 <br>
 
