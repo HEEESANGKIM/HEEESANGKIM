@@ -1,52 +1,48 @@
 
-<div align="center">
-
 # HEESANG KIM
 
 **Computer Science**
 
-<br>
-
-### Portfolio Website
-
-Research · Publications · Projects · Experience
-
-<!--
-<br>
-
-[![Portfolio](https://img.shields.io/badge/Visit%20My%20Portfolio-HEESANGKIM-181717?style=for-the-badge&logo=github)](https://heeesangkim.github.io/)
-
-<br>
--->
-
-</div>
+Research Interests: Robotics · Multi-Agent Systems · Software Development
 
 ---
 
 ## Projects
 
-### 🟢 In Progress
+### In Progress
 
 | Project | Description |
 | :--- | :--- |
 | Express Bus ETA Agents | Multi-agent system for real-time bus arrival tracking and alternative travel planning. |
 | Automated CAD Grouping | Automated grouping and organization of CAD data. |
 
-### 🔵 Completed
+### Completed
 
 | Project | Description |
 | :--- | :--- |
 | [Career Helper](https://github.com/HEEESANGKIM/career-helper) | AI-powered career and job-matching platform. |
 
-### 🟠 On Hold
+### On Hold
 
 | Project | Description |
 | :--- | :--- |
 | Future Letter | Digital letter platform for future delivery. |
 
-### ⚪ Planned
+### Planned
 
-| Project | Research / Development Focus | Timeline |
+| Project | Description | Timeline |
 | :--- | :--- | :--- |
 | Fivatar | AI-powered virtual fitting and avatar technology. | TBD |
-| Multi-Agent Robotic Hand Coordination | Joint-level agent communication, cooperative motion planning, and robotic hand control. | 2027 |
+| AgentHand | Multi-agent robotic hand coordination through joint-level communication and cooperative motion control. | 2027 |
+
+---
+
+## Portfolio Website
+
+Research · Publications · Projects · Experience
+
+*Currently under revision.*
+
+<!--
+[Visit My Portfolio](https://heeesangkim.github.io/)
+-->
