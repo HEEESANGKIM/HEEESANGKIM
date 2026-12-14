@@ -1,7 +1,7 @@
 
 # HEESANG KIM
 
-**Research Interests:** Robotics · Robotic Hands & Joint Actuation · Multi-Agent Systems · Software Development
+**Research Interests:** Robotic Hands & Joint Actuation · Multi-Agent Systems · Software Development
 
 ## Projects
 
