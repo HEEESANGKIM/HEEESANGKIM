@@ -1,11 +1,7 @@
 
 # HEESANG KIM
 
-**Computer Science**
-
-Research Interests: Robotics · Multi-Agent Systems · Software Development
-
----
+**Research Interests**: Robotics · Multi-Agent Systems · Software Development
 
 ## Projects
 
