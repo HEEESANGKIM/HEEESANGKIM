@@ -28,7 +28,7 @@
 | Project | Description | Timeline |
 | :--- | :--- | :--- |
 | Fivatar | AI-powered virtual fitting and avatar technology. | TBD |
-| AgentHand | Joint-level multi-agent communication and cooperative robotic hand control. | 2027 |
+
 
 ## Portfolio Website
 
